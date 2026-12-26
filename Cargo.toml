@@ -1,0 +1,15 @@
+[package]
+name = "kiokurs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.7", features = ["derive"] }
+color-eyre = "0.6.5"
+crossterm = "0.29.0"
+ratatui = "0.30.2"
+rusqlite = "0.40.2"
+strum = "0.28.0"
+strum_macros = "0.28.0"
+time = { version = "0.3.55", features = ["macros"] }
+unicode-segmentation = "1.13.3"
